@@ -14,8 +14,9 @@ Official public release binaries and SHA-256 checksums for **Forma** — 59 offl
 
 | Platform | File | Size | SHA-256 |
 | --- | --- | --- | --- |
-| **Windows 10/11 (64-bit)** | `Forma_0.1.0_x64-setup.exe` *(pending Microsoft SmartScreen review)* | `4.53 MiB` | `e66faf9016c842c1581f1c5ada23aad96e471f820d2e5e0737ab299e38de41e0` |
-| **Android 7.0+ (Universal, signed v2/v3)** | `Forma_0.1.0_android.apk` | `79.62 MiB` | `bd467c537b5d48b9141c1f8a344892d252927725eea426c05101853ffb1aa0d2` |
+| **Windows 1-Click Full Edition** | `Forma_0.1.0_x64-full-setup.exe` *(FFmpeg + Office fallback bundled)* | `61.00 MiB` | `f76724eec5a0ea882f6c5511bec7696ecc1ddf723ebf97dcb18cc425a1674423` |
+| **Windows Lite Edition** | `Forma_0.1.0_x64-setup.exe` *(untouched for Microsoft SmartScreen review)* | `4.53 MiB` | `e66faf9016c842c1581f1c5ada23aad96e471f820d2e5e0737ab299e38de41e0` |
+| **Android 7.0+ (Universal, signed v2/v3)** | `Forma_0.1.0_android.apk` | `79.86 MiB` | `5d59512bd5c6092f6f1617e16cee0e7cfc92e77af57f6f93549d4e55460c8a99` |
 
 ### Verify Your Download (Windows PowerShell)
 
