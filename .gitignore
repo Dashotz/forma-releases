@@ -1,0 +1,12 @@
+# Attach installers to GitHub Releases instead of committing binaries to git
+*.exe
+*.apk
+*.msi
+*.dmg
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
